@@ -1,0 +1,17 @@
+feature,importance
+num__failed_logins,0.3785679529799322
+num__login_attempts,0.321544770411571
+num__ip_reputation_score,0.23377025621238925
+cat__browser_type_Unknown,0.041621460127001214
+num__session_duration,0.011168415917765902
+num__unusual_time_access,0.01032989005074625
+num__network_packet_size,0.002830453256479531
+cat__encryption_used_AES,0.0001668010441147904
+cat__protocol_type_TCP,0.0
+cat__protocol_type_ICMP,0.0
+cat__encryption_used_DES,0.0
+cat__protocol_type_UDP,0.0
+cat__browser_type_Chrome,0.0
+cat__browser_type_Edge,0.0
+cat__browser_type_Firefox,0.0
+cat__browser_type_Safari,0.0
